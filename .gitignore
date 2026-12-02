@@ -1,0 +1,12 @@
+# Local artifacts & decompilation cache
+.local/
+.gradle/
+.idea/
+.kotlin/
+build/
+app/build/
+local.properties
+*.iml
+*.apk
+*.keystore
+*.jks
